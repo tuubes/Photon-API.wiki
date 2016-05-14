@@ -16,9 +16,3 @@ Pour simplifier les calculs des développeurs, tous les angles sont en **degrés
 
 ## L'implémentation
 * L'implémentation peut utiliser autant de bibliothèques externes qu'elle le souhaite.
-
-## Le Github
-* Le dépôt github de Photon-API est divisé en plusieurs branches:
-  * master: branche stable, contient généralement la dernière release
-  * develop: branche de développement. Une fois que le développement d'une version est terminé, elle est envoyée dans la branche master.
-  * d'autres branches, une par nouvelle fonctionnalité. Une fois qu'une fonctionnalité est terminée, elle est envoyée dans la branche develop. Le nom d'une branche est simplement le nom de la fonctionnalité. Par exemple, l'API de commande a été développée dans la branche `command-api`.
