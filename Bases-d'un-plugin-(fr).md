@@ -11,23 +11,18 @@ import org.mcphoton.plugin.JavaPlugin;
 
 public class MonPlugin extends JavaPlugin {
     @Override
-    public String name() {
+    public String getName() {
         return "MonPlugin";//Définissez ici le nom de votre plugin
     }
 
     @Override
-    public String author() {
+    public String getAuthor() {
         return "TheElectronWill";//Définissez ici le nom de l'auteur du plugin (votre nom)
     }
 
     @Override
-    public String version() {
+    public String getVersion() {
         return "1.0";//Définissez ici la version de votre plugin, sans "v" au début.
-    }
-
-    @Override
-    public String dependancies() {
-        return "";//Définissez ici les dépendances de votre plugin. Ici il n'y en a pas
     }
 
     @Override
