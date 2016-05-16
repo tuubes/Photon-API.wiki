@@ -10,7 +10,7 @@ Le code doit respecter les règles suivantes :
 * La taille d'une ligne est de 110 colonnes maximum (pour le code comme pour les commentaires).
 * Le code est correctement formaté : espaces au bons endroits, code bien indenté, imports organisés, etc.
 * La javadoc est également formatée.
-* Les accolades ouvrantes (caractère '{') se trouvent sur la même ligne que la fonction ou la condition.
+* Les accolades ouvrantes (caractère `{`) se trouvent sur la même ligne que la fonction ou la condition.
 
 ### À propos des angles (pitch, yaw, etc.)
 Pour simplifier les calculs des développeurs, tous les angles sont en **degrés**, sous forme de **float**. La conversion format mojang (unités de 1/256 tour de cercle) <-> degrés se fait dans les paquets réseaux. Toute l'API travaille avec des degrés.
