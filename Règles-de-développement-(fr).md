@@ -3,6 +3,7 @@
 Le code doit respecter les règles suivantes :
 * Le code est clair et efficace. Mais ne cherchez pas non plus la micro-optimisation !
 * Le code peut et devrait utiliser les nouveautés des dernières version de Java (7 et 8), à condition que cela ne le rende pas moins clair ni trop peu performant.
+* Le code respecte [les conventions de nommage de Java](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html).
 * Le code est correctement documenté **en anglais**. Des traductions peuvent être proposées à part. Dans la version de développement (pre-release), on peut s'abstenir de documenter les méthodes "évidentes" de type getter/setter.
 * Le code est indenté avec des tabulations (caractère `\t`), pas des espaces.
 * Les retours à la ligne sont de type UNIX, c'est-à-dire le caractère `\n`.
