@@ -23,6 +23,12 @@ int getVelocity()
 
 # Formatting
 * Maximum line length: 110.
+* Opening brackets: on the same line. Example:
+```java
+public void function() {
+//code
+}
+```
 * One space after each comma.
 * One space before and after each operator.
 * Keep getters and setters together. Example:
