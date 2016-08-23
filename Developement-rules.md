@@ -31,7 +31,7 @@ public void function() {
 ```
 * One space after each comma.
 * One space before and after each operator.
-* Keep getters and setters together. Example:
+* Keep getters and setters together, the getter before the setter. Example:
 ```java
 int getVelocity();
 void setVelocity(int velocity);
