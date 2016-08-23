@@ -49,6 +49,10 @@ return new BufferedReader(new InputStreamReader(myFactory.createIS(myConfig.getS
 ```
 * **Don't blindly follow the minecraft protocol** (nor any mojang's choice). Think and be logical.  
 Example: the protocol allows to set the passenger of any entity, even if it isn't a vehicle. Does that make any sense? Not really. So don't add a passenger feature to the Entity base interface. And don't worry about a missing feature: _it will always be possible with the packets._
+* **Don't blindly copy bukkit, spongepowered, forge nor any other API for minecraft**. Because:
+    1. Plagiarism is bad.
+    2. The photon's architecture is unique and the others APIs don't perfectly fit with it.
+    3. The photon's implementation only supports a few features, so adding big parts of other APIs in the photon API will make the implementation's programming harder.
 * Use the available tools instead of recreating something that already exists in the project.
 * Don't try to optimize everything at the beginning. Write clear code, test it and then optimize it.
 * But **don't forget optimization** either! There are simple things that can make your code much more efficient, like: avoid thread-safe things when you don't need thread safety (e.g. using StringBuilder instead of StringBuffer), avoid superfluous computations, avoid copying data.
