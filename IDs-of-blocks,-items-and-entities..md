@@ -12,7 +12,7 @@ int fullId = id << 4 | (metadata & 15); // The 4 low bits define the metadata, t
 ```
 
 # Items and stacks
-Each stack of item has - among other things - 16 bits of data that define its damage. The damage isn't part of the item's type but only of the stack! What's interesting is that damage can be used like the block's metadata: to create variants of items, with different colors for instance.  
+Each stack of item has - among other things - 16 bits of data that define its damage (_the damage isn't part of the item's type but only of the stack!_) What's interesting is that damage can be used like the block's metadata: to create variants of items, with different colors for instance.  
 
 Note: sometimes on the web, item's damage is referred to as "item's metadata".  
 Help: You can find a description of the stack's format on [wiki.vg](http://wiki.vg/Slot_Data).
