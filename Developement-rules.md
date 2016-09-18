@@ -7,7 +7,7 @@
 * Respect Java naming conventions, especially:
     * lowerCamelCase for variables and functions: `Object myVariable` `void myFunction()`
     * UpperCamelCase for class names: `class MyClass`
-    * UPPER_CASE for constants: `static String CONSTANT_STRING`
+    * UPPER_CASE for constants: `static final String CONSTANT_STRING`
 * **Enjoy coding!** You'll be much better if you enjoy what you're doing :smiley:. 
 
 # Documentation
